@@ -1,0 +1,18 @@
+:root { --f1-red: #e10600; --bg: #15151e; --card: #1f1f2b; }
+body { background: var(--bg); color: #f1f1f1; font-family: 'Segoe UI', system-ui, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.navbar { background: #000 !important; border-bottom: 3px solid var(--f1-red); }
+.navbar-brand span { color: var(--f1-red); font-weight: 800; font-style: italic; }
+.nav-link.active { color: var(--f1-red) !important; font-weight: 600; }
+.hero { background: linear-gradient(120deg, rgba(0,0,0,.85), rgba(225,6,0,.55)), repeating-linear-gradient(45deg, #222 0 20px, #2a2a2a 20px 40px); padding: 90px 0; }
+.hero h1 { font-weight: 800; font-style: italic; text-transform: uppercase; }
+.f1-card { background: var(--card); border: 0; border-left: 5px solid var(--f1-red); border-radius: 8px; transition: transform .2s; height: 100%; }
+.f1-card:hover { transform: translateY(-4px); }
+.f1-card .num { font-size: 2.4rem; font-weight: 800; color: var(--f1-red); line-height: 1; }
+.page-title { border-left: 6px solid var(--f1-red); padding-left: 14px; margin: 32px 0 24px; font-weight: 700; text-transform: uppercase; }
+.btn-f1 { background: var(--f1-red); color: #fff; border: 0; }
+.btn-f1:hover { background: #b00500; color: #fff; }
+.table { --bs-table-bg: var(--card); --bs-table-color: #f1f1f1; }
+footer { background: #000; border-top: 3px solid var(--f1-red); }
+.team-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; margin-right: 8px; }
+.option-btn { text-align: left; }
